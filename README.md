@@ -22,6 +22,35 @@
 - **UI 微交互动效**。观默的第 9 期合集展示了搜索、输入、进度和通知等场景的反馈，可参考光影变化如何提示状态。[@guanmo_ai](https://x.com/guanmo_ai/status/2127389120993653129)
 - **网页组件与动效资源**。Marco 在帖中分享了 3D 和滚动页面参考、动画着色器与页脚案例。[Scrolltide](https://scrolltide.co) · [Scroll Shaders](https://scrollshaders.com/) · [Footer Design](https://footer.design/) · [@maarcoofdezz](https://x.com/maarcoofdezz/status/2127356599379325199)
 
+## 审美与设计规范 Skill
+
+- **UI UX Pro Max**。按行业和产品风格生成整套配色、字体和界面规范。[github.com/nextlevelbuild/ui-ux-pro-max-skill](https://github.com/nextlevelbuild/ui-ux-pro-max-skill)
+- **Taste Skill**。约束 Agent 按商业产品的水准排页面、选字体和配图，避免千篇一律的模板感。[github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+- **Impeccable**。内置 62 条界面质量检查规则，可让 Agent 对已有页面做审美评审和精修。[github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+- **Emil Kowalski Skills**。Emil 在 Vercel、Linear 做设计工程时积累的界面与动效经验，教 AI 选择合适的微交互曲线和时长。[github.com/emilkowalski/skill](https://github.com/emilkowalski/skill)
+
+## 原型、样式与基础组件
+
+- **Penpot**。开源免费的原型设计工具，可直接导出前端代码和设计变量。[github.com/penpot/penpot](https://github.com/penpot/penpot)
+- **shadcn/ui**。把组件源码直接拷进项目里改，是 AI 写前端命中率较高的一套组件库。[github.com/shadcn-ui/ui](https://github.com/shadcn-ui/ui)
+- **Tailwind CSS**。用类名直接控制布局、间距和响应式，AI 写样式最省心。[github.com/tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)
+- **Radix UI**。无样式的底层交互组件，弹窗、下拉菜单和键盘操作都已兜底。[github.com/radix-ui/primitives](https://github.com/radix-ui/primitives)
+- **Lucide**。线条干净、风格统一的开源图标库。[github.com/lucide-icons/lucide](https://github.com/lucide-icons/lucide)
+
+## 微交互、动效与高频控件
+
+- **Motion**。Web 端主力动画库，支持弹簧物理效果、布局过渡和滚动动画。[github.com/motiondivision/motion](https://github.com/motiondivision/motion)
+- **Magic UI**。带光效和动效的现成组件，适合官网首屏和展示卡片。[github.com/magicuidesign/magicui](https://github.com/magicuidesign/magicui)
+- **Floating UI**。处理悬浮菜单、气泡提示和下拉框定位，不会溢出屏幕边界。[github.com/floating-ui/floating-ui](https://github.com/floating-ui/floating-ui)
+- **Sonner**。手感顺滑的轻提示通知组件。[github.com/emilkowalski/sonner](https://github.com/emilkowalski/sonner)
+- **dnd kit**。做看板排序和列表拖拽重排较稳的 React 拖拽库。[github.com/clauderic/dnd-kit](https://github.com/clauderic/dnd-kit)
+- **Recharts**。为后台和数据分析页面绘制交互图表的常用库。[github.com/recharts/recharts](https://github.com/recharts/recharts)
+
+## 预览与浏览器验收
+
+- **Storybook**。把每个界面组件单独拿出来预览各种状态，调样式不必来回切换页面。[github.com/storybookjs/storybook](https://github.com/storybookjs/storybook)
+- **Playwright**。让 Agent 自己打开真实浏览器运行页面、截图，验收排版和交互是否出错。[github.com/microsoft/playwright](https://github.com/microsoft/playwright)
+
 ## 初步计划
 
 - [ ] **起草界面规范。** 参考设计系统示例，在 `DESIGN.md` 记录颜色用途、排版、间距、圆角和组件状态。
